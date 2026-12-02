@@ -1,5 +1,11 @@
 # Audio Interface Diag
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 Audio Interface Diag (AID) is a sister diagnostic tool to DeckChek and MIDI Test. One shared measurement engine powers three modes:
 
 - **Live** — passive, low-overhead monitoring while performing.
